@@ -16,7 +16,7 @@
 
   "github": {
     "_help": "Where the project lives on GitHub. The checker and to-do page use this to list the photos folder. On a github.io address they work it out from the address, so a copy (fork) needs no change here; this is used when running a copy on your own computer.",
-    "repo": "Codehistoria/ecw-sieges-map",
+    "repo": "HistoryInCode/ecw-sieges-map",
     "branch": "main"
   },
 
@@ -66,14 +66,14 @@
   },
 
   "sides": [
-    { "value": "Parliamentarians", "label": "Parliament", "plural": "Parliamentarians", "colour": "#24508f" },
-    { "value": "Royalists", "label": "Royalists", "plural": "Royalists", "colour": "#b0202e" },
+    { "value": "Parliamentarians", "label": "Parliament", "plural": "Parliamentarians", "colour": "#b0202e" },
+    { "value": "Royalists", "label": "Royalists", "plural": "Royalists", "colour":  "#24508f" },
     { "value": "Scots", "label": "Scots", "plural": "the Scots", "colour": "#e0ad1f" }
   ],
 
   "help_help": "The 'How to use this map' guide: one step per part of the page. 'target' is the part to point at (#map, #storiesBox, #hist, #sides, #sizeToggle, #search, #resetAll); add, remove, reorder or reword freely.",
   "help": [
-    { "target": "#map", "title": "The map", "text": "Each circle is a siege, coloured by the side that prevailed: blue for Parliament, red for the Royalists, yellow for the Scots. A number means several sieges at one place. Click a circle to read about it, and zoom in to see the names." },
+    { "target": "#map", "title": "The map", "text": "Each circle is a siege, coloured by the side that prevailed: blue for Royalists, red for the Parliamentarians, yellow for the Scots. A number means several sieges at one place. Click a circle to read about it, and zoom in to see the names." },
     { "target": "#storiesBox", "title": "Stories", "text": "Open Stories to pick a thread: how sieges ended, a campaign, a commander or a theme. The map shows only those sieges, with an account of what links them, and Follow the story takes you through them one at a time." },
     { "target": "#hist", "title": "Sieges begun, by year", "text": "Click a year to see only the sieges that began then, or press Play to watch the wars unfold year by year." },
     { "target": "#sides", "title": "Who prevailed", "text": "Untick a side to hide the sieges it won. Underneath, you can size the circles by how long each siege lasted." },
@@ -82,12 +82,11 @@
   ],
 
   "viewCount": {
-    "_help": "Counts one view per visit and shows the total under the map's footer. service: 'abacus' (no sign-up needed), 'goatcounter' (free account; put its site code in 'goatcounter') or 'none' to switch off. 'showOnMap' false hides the total from visitors (it still shows on the to-do page). countOn: only count on these web addresses (leave empty to count anywhere except a local copy).",
-    "service": "abacus",
-    "namespace": "codehistoria-ecw-sieges-map",
-    "key": "map-views",
-    "goatcounter": "",
-    "countOn": ["codehistoria.github.io"],
+    "_help": "Counts visits to the map page only, using GoatCounter. The to-do page reads the same map-page total but does not load the tracker. Set 'showOnMap' to false to hide the counter on the map while continuing to count map visits and show the total on the to-do page.",
+    "service": "goatcounter",
+    "goatcounter": "historyincode",
+    "path": "/ecw-sieges-map",
+    "countOn": ["historyincode.net", "historyincode.github.io"],
     "showOnMap": true,
     "since": "November 2026",
     "label": "Viewed {n} times{since}"
